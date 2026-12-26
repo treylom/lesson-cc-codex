@@ -36,7 +36,7 @@
 
 Claude Code 는 외부 마켓의 자동 업데이트가 처음에는 꺼져 있습니다. 켜 두시길 권합니다: /plugin → Marketplaces → tofukyung-plugins → Turn on auto-update. 이 마켓에서 설치한 플러그인에 모두 적용됩니다.
 
-전에 이 저장소의 마켓(`lesson-cc-codex-marketplace`)으로 설치했다면: `claude plugin uninstall cc-codex-lessons@lesson-cc-codex-marketplace --keep-data` 뒤 위 두 줄로 설치하세요.
+전에 이 저장소의 마켓(`lesson-cc-codex-marketplace`)으로 설치했다면: 예전 것을 먼저 끄고 새로 설치한 뒤 지우세요. 차례는 [옮기기 안내](https://github.com/treylom/tofukyung-plugins#예전-저장소별-마켓플레이스에서-옮기기)에 있습니다.
 
 **방법 B. 직접 클론** — 터미널에서:
 ```bash
