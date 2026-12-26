@@ -22,9 +22,12 @@
 **방법 A. 플러그인 (권장)** — Claude Code 대화창에서:
 ```text
 /plugin marketplace add https://github.com/treylom/tofukyung-plugins.git
-/plugin install cc-codex-lessons
+/plugin install cc-codex-lessons@tofukyung-plugins
 ```
 > 두 줄을 **한 줄씩** 입력(한꺼번에 붙여넣으면 주소 깨짐). `tofukyung-plugins` 마켓에 강의 도구(lesson-cc-codex·knowledge-manager 등)가 함께 들어 있습니다.
+
+Claude Code 는 외부 마켓의 자동 업데이트가 처음에는 꺼져 있습니다. 켜 두시길 권합니다: /plugin → Marketplaces → tofukyung-plugins → Turn on auto-update. 이 마켓에서 설치한 플러그인에 모두 적용됩니다.
+
 **방법 B. 직접 클론** — 터미널에서:
 ```bash
 git clone https://github.com/treylom/lesson-cc-codex.git ~/.claude/skills/lesson-cc-codex
@@ -32,6 +35,12 @@ git clone https://github.com/treylom/lesson-cc-codex.git ~/.claude/skills/lesson
 설치 후 `/lesson-cc-codex cc-01` 로 시작.
 
 ### Codex
+플러그인 마켓(이 설치는 시험하지 못했습니다. 안 되면 아래 클론 방법을 쓰세요):
+```bash
+codex plugin marketplace add treylom/tofukyung-plugins
+codex plugin add cc-codex-lessons@tofukyung-plugins
+```
+
 1. 저장소를 클론합니다:
    ```bash
    git clone https://github.com/treylom/lesson-cc-codex.git
