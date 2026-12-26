@@ -44,13 +44,7 @@ git clone https://github.com/treylom/lesson-cc-codex.git ~/.claude/skills/lesson
 ```
 클론 후 Claude Code를 다시 시작하면 `/lesson-cc-codex` 명령을 쓸 수 있습니다.
 
-**Codex 플러그인** — 터미널에서 아래 두 줄입니다(이 설치는 시험하지 못했습니다. 안 되면 그 아래 클론 방법을 쓰세요):
-```bash
-codex plugin marketplace add treylom/tofukyung-plugins
-codex plugin add cc-codex-lessons@tofukyung-plugins
-```
-
-**Codex에서도 똑같이 돼요** — 저장소를 클론한 폴더에서 Codex를 실행하고 `$lesson-cc-codex codex-01` 로 호출합니다:
+**Codex에서도 똑같이 돼요** — 저장소를 클론한 폴더에서 Codex를 실행하고 `$lesson-cc-codex codex-01` 로 호출합니다. Codex에서는 이 클론 방법을 쓰세요. 플러그인 마켓으로 설치하면 본 강의 스킬(`lesson-cc-codex`)이 들어오지 않아요(codex-cli 0.174.0 에서 확인):
 ```bash
 git clone https://github.com/treylom/lesson-cc-codex.git
 cd lesson-cc-codex && codex      # 이 폴더에서 실행

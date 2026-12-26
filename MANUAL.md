@@ -35,11 +35,7 @@ git clone https://github.com/treylom/lesson-cc-codex.git ~/.claude/skills/lesson
 설치 후 `/lesson-cc-codex cc-01` 로 시작.
 
 ### Codex
-플러그인 마켓(이 설치는 시험하지 못했습니다. 안 되면 아래 클론 방법을 쓰세요):
-```bash
-codex plugin marketplace add treylom/tofukyung-plugins
-codex plugin add cc-codex-lessons@tofukyung-plugins
-```
+Codex에서는 클론 방법을 씁니다. 플러그인 마켓으로 설치하면 본 강의 스킬(`lesson-cc-codex`)이 들어오지 않습니다(codex-cli 0.174.0 에서 확인).
 
 1. 저장소를 클론합니다:
    ```bash
